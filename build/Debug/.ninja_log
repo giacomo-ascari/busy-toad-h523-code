@@ -1,0 +1,26 @@
+# ninja log v7
+2	24	1795901932001771915	CMakeFiles/busy-toad-h523-code.dir/startup_stm32h523xx.s.obj	2c0d19e757705f29
+2	66	1795901932001532409	CMakeFiles/busy-toad-h523-code.dir/Core/Src/sysmem.c.obj	b3b2f541702ac493
+2	75	1795901932001642882	CMakeFiles/busy-toad-h523-code.dir/Core/Src/syscalls.c.obj	199562b72d5fa501
+7	308	1795901932006198374	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_pwr_ex.c.obj	fd5154aea2b8533f
+1	317	1795901931999572583	CMakeFiles/busy-toad-h523-code.dir/Core/Src/main.c.obj	e59cbcf5cb603ab4
+8	346	1795901932006572529	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal.c.obj	ba90a67f3040fe9b
+3	356	1795901932002804714	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_gpio.c.obj	1faa34c1231621f
+2	372	1795901932002093227	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_cortex.c.obj	f348c677874be80c
+5	384	1795901932004838682	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_pwr.c.obj	423016e5deff556b
+2	398	1795901932001929135	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32h5xx.c.obj	cc808e1123043b35
+1	412	1795901932001211854	CMakeFiles/busy-toad-h523-code.dir/Core/Src/stm32h5xx_it.c.obj	e7e80e774e51fba1
+24	453	1795901932023515675	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_exti.c.obj	a7bffcad1ee58eab
+3	460	1795901932002544835	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_flash.c.obj	7b65775c9a11c844
+2	479	1795901932002258112	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_rcc.c.obj	7f8ab0bdcb59c351
+3	497	1795901932002688728	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_flash_ex.c.obj	c27dd44b9f56d34b
+2	501	1795901932001379865	CMakeFiles/busy-toad-h523-code.dir/Core/Src/stm32h5xx_hal_msp.c.obj	8b3cf41444fd2525
+5	507	1795901932004596904	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_dma_ex.c.obj	d2e435dabc9cc41d
+66	517	1795901932064572071	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_icache.c.obj	33758e7f2f43aee0
+5	519	1795901932004043958	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_dma.c.obj	e73c657fac350449
+3	557	1795901932002404802	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_rcc_ex.c.obj	5bc433d3be9a7a6a
+309	581	1795901932309081328	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_spi_ex.c.obj	27e97bb460f0e551
+346	612	1795901932344874774	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_uart_ex.c.obj	6d4ca2e0cb6a8f63
+75	622	1795901932073572000	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_spi.c.obj	ab4395af62800a5
+317	694	1795901932316157072	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_uart.c.obj	b13a25fbb8157c7c
+694	771	1795901932692567117	busy-toad-h523-code.elf	11abae3ee03f1861
