@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug (OpenOCD, ST-Link)",
+            "cwd": "${workspaceFolder}",
+            "executable": "${workspaceFolder}/build/Debug/busy-toad-h523-code.elf",
+            "request": "launch",
+            "type": "cortex-debug",
+            "servertype": "openocd",
+            "configFiles": ["openocd.cfg"],
+            "preLaunchTask": "Build (Debug)",
+            "runToEntryPoint": "main",
+            "gdbPath": "gdb-multiarch"
+        }
+    ]
+}
